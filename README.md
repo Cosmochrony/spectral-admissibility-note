@@ -89,7 +89,7 @@ organised into internal phases:
 
 | Phase | Papers | Central output | Status |
 |---|---|---|---|
-| SU(2) precursors | SpAdm, SpCap, SpGram, 3Gen | $Q_8 \subset 2I$; binary cover dominance, $d=6,12,24$ | P/S |
+| SU(2) precursors | SpAdm, SpCap, SpGram, 3Gen | $Q_8 \subset 2I$; lift surplus over the $SO(3)$ quotient, $d=12,24$; capacity maximality refuted | P/S |
 | LPS phase | SpRel, O1–O8 | geometric obstruction; no cascade-exponent bound | P/O |
 | Heisenberg transition | O9–O15 | crossover $\approx 4.5$, unfolded $\delta_{\mathrm{exact}}=3$; cond. bound | P/C |
 | Pair + transfer boundary | O16–O24 | $c_{\mathrm{BI}} \to \delta_{\mathrm{pair}}$ fibre-conditionality closed | C |

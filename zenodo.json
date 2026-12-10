@@ -5,5 +5,5 @@
   "main_tex": "tex/SpectralAdmissibilityNote.tex",
   "zenodo_id": 20402946,
   "doi": "10.5281/zenodo.20402946",
-  "notes": "Version 2.3 aligns its SpectralCapacity entries with that paper's version 3.0: the binary-polyhedral maximality claims are withdrawn, capacity depends on the generating set and is unbounded at fixed even valence, and the place of 2I in the thread now rests partly on an input."
+  "notes": "Version 2.4 aligns its SpectralAdmissibility entries with that paper's version 2.1: the LPS graphs are a separate family, not a Ramanujan approximation of SU(2), and Delta(27) and Sigma(168) are not nested. The four levels of [H-color] are named, and every entry states the current status of the records it cites."
 }
